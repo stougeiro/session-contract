@@ -1,49 +1,53 @@
 <?php declare(strict_types=1);
 
-    namespace STDW\Contract\Session;
+namespace STDW\Contract\Session;
 
 
-    interface SessionInterface
-    {
-        /** @return void 
-         */
-        public function start(): void;
+interface SessionInterface
+{
+    /**
+     * @return void
+     */
+    public function start(): void;
 
-        /** @return string 
-         */
-        public function id(): string;
+    /**
+     * @return string
+     */
+    public function id(): string;
 
-        /**
-         * @param string $key 
-         * @return bool 
-         */
-        public function has(string $key): bool;
+    /**
+     * @param string $key
+     * @return bool
+     */
+    public function has(string $key): bool;
 
-        /**
-         * @param string $key 
-         * @param mixed $default 
-         * @return mixed 
-         */
-        public function get(string $key, mixed $default = null): mixed;
+    /**
+     * @param string $key
+     * @param mixed $default
+     * @return mixed
+     */
+    public function get(string $key, mixed $default = null): mixed;
 
-        /**
-         * @param string $key 
-         * @param mixed $value 
-         * @return void 
-         */
-        public function set(string $key, mixed $value): void;
+    /**
+     * @param string $key
+     * @param mixed $value
+     * @return void
+     */
+    public function set(string $key, mixed $value): void;
 
-        /**
-         * @param string $key 
-         * @return void 
-         */
-        public function remove(string $key): void;
+    /**
+     * @param string $key
+     * @return void
+     */
+    public function remove(string $key): void;
 
-        /** @return void 
-         */
-        public function clear(): void;
+    /**
+     * @return void
+     */
+    public function clear(): void;
 
-        /** @return void 
-         */
-        public function destroy(): void;
-    }
+    /**
+     * @return void
+     */
+    public function destroy(): void;
+}

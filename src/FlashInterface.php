@@ -1,25 +1,26 @@
 <?php declare(strict_types=1);
 
-    namespace STDW\Contract\Session;
+namespace STDW\Contract\Session;
 
 
-    interface FlashInterface
-    {
-        /**
-         * @param string $key 
-         * @param mixed $default 
-         * @return mixed 
-         */
-        public function get(string $key, mixed $default = null): mixed;
+interface FlashInterface
+{
+    /**
+     * @param string $key
+     * @param mixed $default
+     * @return mixed
+     */
+    public function get(string $key, mixed $default = null): mixed;
 
-        /**
-         * @param string $key 
-         * @param mixed $value 
-         * @return void 
-         */
-        public function set(string $key, mixed $value): void;
+    /**
+     * @param string $key
+     * @param mixed $value
+     * @return void
+     */
+    public function set(string $key, mixed $value): void;
 
-        /** @return void 
-         */
-        public function clear(): void;
-    }
+    /**
+     * @return void
+     */
+    public function clear(): void;
+}

@@ -1,47 +1,57 @@
 <?php declare(strict_types=1);
 
-    namespace STDW\Contract\Session;
+namespace STDW\Contract\Session;
 
 
-    interface SessionConfigInterface
-    {
-        /** @return string
-         */
-        public function handler(): string;
+interface SessionConfigInterface
+{
+    /**
+     * @return string
+     */
+    public function handler(): string;
 
-        /** @return string
-         */
-        public function name(): string;
+    /**
+     * @return string
+     */
+    public function name(): string;
 
-        /** @return string
-         */
-        public function storage(): string;
+    /**
+     * @return string
+     */
+    public function storage(): string;
 
-        /** @return int
-         */
-        public function cookieLifetime(): int;
+    /**
+     * @return int
+     */
+    public function cookieLifetime(): int;
 
-        /** @return string
-         */
-        public function cookieSameSite(): string;
+    /**
+     * @return string
+     */
+    public function cookieSameSite(): string;
 
-        /** @return int
-         */
-        public function gcMaxLifetime(): int;
+    /**
+     * @return int
+     */
+    public function gcMaxLifetime(): int;
 
-        /** @return int
-         */
-        public function gcProbability(): int;
+    /**
+     * @return int
+     */
+    public function gcProbability(): int;
 
-        /** @return int
-         */
-        public function gcDivisor(): int;
+    /**
+     * @return int
+     */
+    public function gcDivisor(): int;
 
-        /** @return int
-         */
-        public function guardRegeneration(): int;
+    /**
+     * @return int
+     */
+    public function guardRegeneration(): int;
 
-        /** @return array<string, mixed>
-         */
-        public function extra(): array;
-    }
+    /**
+     * @return array<string, mixed>
+     */
+    public function extra(): array;
+}
