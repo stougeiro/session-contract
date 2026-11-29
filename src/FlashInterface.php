@@ -3,6 +3,11 @@
 namespace STDW\Contract\Session;
 
 
+/**
+ * Flash-message reads on top of a session. It is intentionally separate from
+ * SessionInterface and not coupled to it: an implementation may use a session
+ * as its backing store, but this contract only describes the flash capability.
+ */
 interface FlashInterface
 {
     /**
