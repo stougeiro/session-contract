@@ -2,6 +2,8 @@
 
 namespace STDW\Contract\Session;
 
+use STDW\Contract\Session\Type\SameSite;
+
 
 interface SessionConfigInterface
 {
@@ -26,9 +28,9 @@ interface SessionConfigInterface
     public function cookieLifetime(): int;
 
     /**
-     * @return string
+     * @return SameSite
      */
-    public function cookieSameSite(): string;
+    public function cookieSameSite(): SameSite;
 
     /**
      * @return int
@@ -46,6 +48,10 @@ interface SessionConfigInterface
     public function gcDivisor(): int;
 
     /**
+     * Interval, in seconds, for the automatic session-id regeneration policy.
+     * It does not expose a capability; SessionInterface::regenerate() is the
+     * explicit trigger.
+     *
      * @return int
      */
     public function guardRegeneration(): int;

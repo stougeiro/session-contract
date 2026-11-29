@@ -16,6 +16,15 @@ interface SessionInterface
     public function id(): string;
 
     /**
+     * Regenerates the session identifier, keeping the session data. This is
+     * the explicit trigger; SessionConfigInterface::guardRegeneration() only
+     * sets the interval for automatic regeneration.
+     *
+     * @return void
+     */
+    public function regenerate(): void;
+
+    /**
      * @param string $key
      * @return bool
      */
