@@ -40,7 +40,7 @@ composer require stougeiro/session-contract
 
 Below is a list of known implementations maintained by the community.
 
-- `stougeiro/router`  
+- `stougeiro/session`  
   Repository: https://github.com/stougeiro/session
 
 ---
